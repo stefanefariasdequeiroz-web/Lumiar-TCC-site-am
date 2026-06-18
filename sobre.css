@@ -1,0 +1,192 @@
+*{ /* resete basico */ 
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+} 
+
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+/*font-family: 'Google Sans Flex';*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+/*font-family: 'Cinzel'; */
+
+
+/*tela 1 nav*/
+
+header{ 
+    background-color: #f1a1ba;
+    height: 80px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+
+    font-family: 'Google Sans Flex';
+}
+
+#h1-header{
+    font-size: 15px;
+
+    margin-top: 20px;
+    margin-left: 35px;
+    margin-bottom: 20px;
+
+    height: 35px ;
+    background-color:#cf6080 ;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+nav{
+    margin-top: 30px;
+    margin-right: 40px;
+    font-size: 20px; 
+}
+
+nav a{
+    width: 100% ;
+    height: 35px ;
+    background-color:#88bce0 ;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    gap: 20px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+#cor-diferente-nav-inicio{
+    background-color: #cf6080 ;
+}
+
+/*tela 1 foto e frase*/
+
+#antonia-maria-container{ 
+    display: flex;
+
+    font-family: 'Cinzel';
+}
+
+.nome-antonia{ 
+    text-align: center;
+    margin-top: 200px;
+    margin-left: 120px;
+    margin-right: 50px;
+    font-size: 50px;
+    color: #f1a1ba;
+}
+
+.frase-antonia{
+    color: #88bce0;
+}
+
+.foto-antonia{
+    text-align: right;
+}
+
+/*caixas tela 2 e 3*/
+
+#sessao-conteudo{
+    height: 500px;
+    border-radius: 10px;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+
+/*tela 2 historia*/
+.card-historia{
+    margin-top: 300px;
+    margin-left: 25%;
+    margin-right: 25%;
+    background-color: #cf6080;
+    border-radius: 15px;
+    box-shadow: 10px 10px 20px;
+}
+
+/*tela 3 depoimento*/
+.card-depoimento{
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 200px;
+    background-color:#88bce0 ;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px;
+}
+
+.titulo-card{
+    font-size: 50px;
+    padding: 25px;
+}
+
+.conteudo-card{
+    padding: 45px;
+    font-size: 20px;
+}
+
+
+
+
+
+
+/*RODAPE ANTONIA MARIA*/
+
+.rodape-am {
+    background-color: #f1a1ba;
+    padding: 40px;
+    font-family: arial, sans-serif;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.rodape-logo img {
+    width: 100px;
+    height: auto;
+}
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 10px;
+}
+
+.rodape-links a {
+    color: #f1a1ba;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.rodape-links a:hover {
+    text-decoration: underline;
+}
+
+.rodape-copy {
+    text-align: right;
+    color:  #f1a1ba;
+    font-size: 14px;
+    border-top: 1px solid;
+    padding-top: 15px;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+}
+
+.rodape-links
+
+.rodape-copy {
+    
+}
