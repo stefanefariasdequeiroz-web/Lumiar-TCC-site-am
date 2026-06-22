@@ -20,14 +20,13 @@
     <main> 
         <section id="antonia-maria-container">  <!-- SESSAO DA ANTINIA -->
             <h1 class="nome-antonia"> <strong> ANTÔNIA MARIA <br> <em class="frase-antonia"> Cozinheira com <u>Paixão </u></em> </strong> </h1>
-            <image class="foto-antonia">
-            <img href="./IMAGENS-AM/ANTONIA/image.png" alt="a cozinheira antonia maria" > 
-            </image>
+            <img src="./IMAGENS-AM/ANTONIA/antonia.jpeg" id="antonia">  
         </section>
 
         <section id="sessao-conteudo"> <!-- SESSAO DE CONTEUDO -->
 
             <article> <!-- HISTORIA-->
+                <div class="historia"> 
                 <div class="card-historia"> 
                 <h2 class="titulo-card"> HISTÓRIA </h2>
                 <p class="conteudo-card">
@@ -36,52 +35,104 @@
                     Atualmente, atua como cozinheira profissional há cinco anos na mesma empresa, sendo responsável pela produção diária de refeições para aproximadamente 250 pessoas. Apesar da satisfação com sua profissão, mantém o <u>objetivo de empreender no próprio negócio </u>.
                 </p>
                 </div>
+            </div>
             </article>
 
             <article> <!-- DEPOIMENTO-->
-                <div class="card-depoimento"> 
-                <h2 class="titulo-card"> DEPOIMENTO </h2>
-                <p  class="conteudo-card"> 
+                <div class="depoimento">
+                    <div class="card-depoimento"> 
+                    <h2 class="titulo-card"> DEPOIMENTO </h2>
+                    <p  class="conteudo-card"> 
                     “Eu não esperava um dia ter um site só meu para mostrar o meu trabalho e muito menos esperava que isso fosse fazer uma diferença tão grande na minha vida. Eu mesma já estou mostrando para todos esse trabalho incrível e estou feliz de ter a minha história em um lugar tão especial e bonito.”
                     — Antônia Maria, fundadora da cozinha AM.
-            </div>
-            </article>
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
-            <br> 
+                    </div>
+                </div>
+            </article> 
 
         </section>
+
+
+        <div id="sessao-cards"> <!-- VALORES CARDS -->
+
+        <section class="secao-valores-um"> <!-- Valores cards UM -->
+                <!-- Caixa de cima -->
+            <div class="direcao-um">
+                <div class="valor-card-um">
+                    <img src="./IMAGENS-AM/VALORES/resiliencia-rosa.png"> 
+                    <p> RESILIÊNCIA, PERSEVERANÇA E FÉ </p> 
+                </div> 
+            </div>
+        </section>
+
+
+        <section class="secao-valores-dois"> 
+                <!-- Caixa de baixo -->
+                 <div class="direcao-dois">
+                    <div class="valor-card-dois">
+                        <img src="./IMAGENS-AM/VALORES/estrela-rosa-grande.png"> 
+                        <p> COMPROMETIMENTO EM ENTREGAR SEMPRE O MELHOR PARA OS CLIENTES </p> 
+                    </div>
+    
+                    <div class="valor-card-dois"> 
+                        <img src="./IMAGENS-AM/VALORES/coracao-rosa.png"> 
+                        <p> MOTIVADA E INSPIRADA PELO AMOR DA FAMILIA E PESSOAS PROXÍMAS </p>
+                    </div>
+                </div>
+
+        </section>
+    </div>
+
+    <div id="body-curiosidades">
+        <section class="curiosidades">
+            <h1>CURIOSIDADES</h1>
+            <h2>OUTROS TIPOS DE SERVIÇOS PRESTADOS</h2>
+    
+            <div class="card azul">
+                <img src="./IMAGENS-AM/CURIOSIDADES/bolochocolate.jpg" alt="Bolo de chocolate">
+                <div class="texto">
+                    <h3 class="h3-azul">CONFEITEIRA</h3>
+                    <p class="p-azul">CRIA E PREPARA BOLOS, TORTA, PUDIM, MOUSSE E OUTROS</p>
+                </div>
+            </div>
+    
+            <div class="card rosa">
+                <img src="./IMAGENS-AM/CURIOSIDADES/SALADA.jpg" alt="Salada">
+                <div class="texto">
+                    <h3 class="h3-rosa">NUTRICIONISTA</h3>
+                    <p class="p-rosa">PROMOVE A SAÚDE POR MEIO DA ALIMENTAÇÃO</p>
+                </div>
+            </div>
+    
+            <div class="card azul">
+                <img src="./IMAGENS-AM/CURIOSIDADES/churrasco.jpg" alt="Churrasco">
+                <div class="texto">
+                    <h3 class="h3-azul">CHURRASQUEIRA</h3>
+                    <p class="p-azul">PREPARA AS CARNES, CONTROLAR A TEMPERATURA DA BRASA, ASSA E ORGANIZAR O PREPARO</p>
+                </div>
+            </div>
+    
+            <div class="card rosa">
+                <img src="./IMAGENS-AM/CURIOSIDADES/chocheteira.jpg" alt="Crochê">
+                <div class="texto">
+                    <h3 class="h3-rosa">CROCHETEIRA</h3>
+                    <p class="p-rosa">CUSTOMIZAÇÃO E CRIAÇÃO DE PEÇAS POR MEIO DE MATERIAIS DE CROCHÊ</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+
     </main>
 
 
     <!-- RODAPÉ DA ANTONIA MARIA -->
-<footer class="rodape-am">
-
-    <div class="rodape-conteudo">
-        <div class="rodape-logo">
-            <img src="./imagem/am.png" alt="logo">
-        </div>
-
-        <div class="rodape-links">
-            <a href="./">Inicio</a>
-            <a href="./">Menu</a>
-            <a href="./">Pedido</a>
-            <a href="./">Servico</a>
-        </div>
-
-    </div>
-
-    <div class="rodape-copy">
-        Direitos Reservados à Antonia Maria
+<footer id="rodape-container">
+    <div class="card-ancora">
+        <a href="./">MENU</a> <!-- BOTAO DE MENU-->
+        <a href="./">INÍCIO</a>  <!-- BOTAO PARA VOLTAR AO INICIO-->
+        <a href="./">Faça seu pedido </a> <!-- BOTAO DE PEDIDOS-->
+        <p> Serviço - Cozinheira</p>
+        &copy; Direitos Reservados á Lumiar 
     </div>
 
 </footer>
